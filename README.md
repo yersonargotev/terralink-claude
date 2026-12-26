@@ -26,6 +26,12 @@ In a Claude Code terminal session:
 /plugin install yersonargotev/terralink-claude
 ```
 
+If it answers `Marketplace "yersonargotev/terralink-claude" not found`, name the plugin and its marketplace, and confirm when it asks:
+
+```text
+/plugin install terralink-claude --marketplace yersonargotev/terralink-claude
+```
+
 From a shell:
 
 ```bash
@@ -68,7 +74,7 @@ To check it yourself, run `claude plugin validate` on a clone. It lists every ev
 
 ## Limits
 
-- The list holds the 100 newest open PRs and issues, and the 30 closed ones of each kind updated most recently. In larger repositories, type and press Enter to search all of GitHub's copy.
+- The list holds the 100 newest open PRs and issues, and the 30 closed ones of each kind updated most recently. In larger repositories, type and press Enter to search the whole repository on GitHub.
 - A PR shows up to 300 files, 100 commits, 100 checks, 100 comments and 50 reviews. Very large diffs link to GitHub instead.
 - GitHub Enterprise Server should work through `gh`, but it is untested.
 
