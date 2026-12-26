@@ -1,0 +1,19 @@
+{
+  "name": "terralink-claude",
+  "version": "0.1.0",
+  "description": "Panel con los issues y PRs de GitHub del repositorio abierto, junto al chat, con un botón para enviarlos a Claude.",
+  "author": {
+    "name": "yersonargotev",
+    "url": "https://github.com/yersonargotev"
+  },
+  "homepage": "https://github.com/yersonargotev/terralink-claude",
+  "repository": "https://github.com/yersonargotev/terralink-claude",
+  "license": "MIT",
+  "keywords": [
+    "github",
+    "issues",
+    "pull-requests",
+    "mod",
+    "panel"
+  ]
+}

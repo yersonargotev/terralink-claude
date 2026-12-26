@@ -1,0 +1,16 @@
+{
+  "name": "terralink-claude",
+  "owner": {
+    "name": "yersonargotev"
+  },
+  "metadata": {
+    "description": "Issues y PRs de GitHub junto al chat de Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "terralink-claude",
+      "source": "./",
+      "description": "Panel con los issues y PRs de GitHub del repositorio abierto."
+    }
+  ]
+}
